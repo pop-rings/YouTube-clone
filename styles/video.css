@@ -1,0 +1,58 @@
+.video-grid {
+    display  : grid;
+    grid-template-columns : 1fr 1fr 1fr;
+    column-gap : 16px; 
+    row-gap : 40px;
+}
+.thumbnail-row{
+    position : relative;
+    margin-bottom : 10px; 
+    /* width : 230px;*/
+}
+.thumbnail{
+    width : 100%;
+    /* height : 300px;
+    object-fit : contain,cover;
+    object-position : top,bottom,left,right;
+    border-width : 2px;
+    border-style : solid;
+    border-color : red; */
+}
+.video-info-grid{
+    display : grid;
+    grid-template-columns : 50px 1fr;
+}
+.channel-picture{
+    width : 36px;
+    border-radius:50%;
+    vertical-align : middle;
+}  
+.video-title {
+    vertical-align : middle;
+    font-family : Tahoma;
+    font-size : 14px;
+    font-weight : 500;
+    line-height : 20px;
+} 
+.video-author,
+.video-stats {
+    color : rgb(96, 96, 96); 
+    font-family : arial;
+    font-size : 12px;
+}
+.video-author {
+    margin-bottom : 5px;
+    margin-top: 10px;
+} 
+.video-time{
+    background-color : black;
+    color : white;
+    position : absolute;
+    bottom : 8px;
+    right : 5px;
+    font-style : Roboto,arial;
+    font-size : 12px;
+    font-weight : 500;
+    padding : 4px 4px 4px 4px;
+    border-radius : 2px;
+}
